@@ -39,7 +39,7 @@ abstract contract VerifyDeploySuites is RainDeploySuitesBase {
     string constant AUTO_APPROVE_SUITE = "auto-approve";
 
     /// @inheritdoc RainDeploySuitesBase
-    function declaration() internal pure override returns (DeployDeclaration memory) {
+    function declaration() internal view override returns (DeployDeclaration memory) {
         // slither-disable-next-line uninitialized-local
         DeployDeclaration memory declared;
         LibRainDeployDeclaration.extend(declared);
