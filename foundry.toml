@@ -31,10 +31,10 @@ fs_permissions = [
 forge-std = "1.17.0"
 "@openzeppelin-contracts" = "5.7.0"
 "@openzeppelin-contracts-upgradeable" = "5.7.0"
-"rainlang" = "0.2.39"
+"rainlang" = "0.2.42"
 "rain-verify-interface" = "0.1.0"
-"rain-factory" = "0.2.17"
-"rain-deploy" = "0.1.36"
+"rain-factory" = "0.2.24"
+"rain-deploy" = "0.1.47"
 "rain-metadata" = "0.1.46"
 "rain-sol-codegen" = "0.1.39"
 "rain-solmem" = "0.1.28"
@@ -54,6 +54,7 @@ flare = "${FLARE_RPC_URL}"
 hyperevm = "${HYPEREVM_RPC_URL}"
 polygon = "${POLYGON_RPC_URL}"
 robinhood = "${ROBINHOOD_RPC_URL}"
+zerog = "${ZEROG_RPC_URL}"
 # rain-deploy:generated:rpc_endpoints:end
 
 # rain-deploy:generated:etherscan:begin
@@ -67,4 +68,5 @@ flare = { key = "${CI_DEPLOY_FLARE_ETHERSCAN_API_KEY}", chain = 14 }
 hyperevm = { key = "${CI_DEPLOY_HYPEREVM_ETHERSCAN_API_KEY}", chain = 999 }
 polygon = { key = "${CI_DEPLOY_POLYGON_ETHERSCAN_API_KEY}", chain = 137 }
 robinhood = { key = "${CI_DEPLOY_ROBINHOOD_ETHERSCAN_API_KEY}", chain = 4663, url = "https://robinhoodchain.blockscout.com/api" }
+zerog = { key = "${CI_DEPLOY_ZEROG_ETHERSCAN_API_KEY}", chain = 16661, url = "https://chainscan.0g.ai/open/api" }
 # rain-deploy:generated:etherscan:end
